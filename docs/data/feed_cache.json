@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.02446v1",
+    "source": "arXiv cs.AI",
+    "title": "WASD: Writing Agents Steer Dreams",
+    "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Zero",
+    "link": "https://arxiv.org/abs/2612.02446v1",
+    "published": "2026-12-01T18:59:27Z",
+    "highlight": "WASD: Writing Agents Steer Dreams",
+    "fetched_at": "2026-12-03T01:23:43.892173+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2611.34899v1",
     "source": "arXiv cs.AI",
     "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
@@ -988,15 +998,5 @@
     "published": "2026-09-14T13:10:06-07:00",
     "highlight": "FATHER",
     "fetched_at": "2026-09-15T18:38:12.110548+00:00"
-  },
-  {
-    "id": "https://techcrunch.com/?p=3163478",
-    "source": "TechCrunch AI",
-    "title": "Only at TechCrunch Disrupt 2026: What happens when OpenAI ships your roadmap?",
-    "summary": "If you're building an AI company, the question isn't whether foundation models will continue to evolve. It's whether your company will continue creating value as they do. Don't miss this interactive session on the Builders Stage at TechCrunch Disrupt 2026.",
-    "link": "https://techcrunch.com/2026/09/14/only-at-techcrunch-disrupt-2026-what-happens-when-openai-ships-your-roadmap/",
-    "published": "Mon, 14 Sep 2026 15:00:00 +0000",
-    "highlight": "Only at TechCrunch Disrupt 2026: What happens when OpenAI ships your roadmap?",
-    "fetched_at": "2026-09-14T17:20:12.223924+00:00"
   }
 ]
