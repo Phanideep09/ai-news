@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.06304v1",
+    "source": "arXiv cs.AI",
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders.\n  We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic c",
+    "link": "https://arxiv.org/abs/2612.06304v1",
+    "published": "2026-12-03T18:59:00Z",
+    "highlight": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "fetched_at": "2026-12-04T14:09:40.134754+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.02446v1",
     "source": "arXiv cs.AI",
     "title": "WASD: Writing Agents Steer Dreams",
@@ -988,15 +998,5 @@
     "published": "Tue, 15 Sep 2026 14:30:00 +0000",
     "highlight": "Discover how to take your startup from prototype to production at TechCrunch Disrupt 2026",
     "fetched_at": "2026-09-15T18:38:11.424519+00:00"
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1250659",
-    "source": "Product Hunt",
-    "title": "FATHER",
-    "summary": "<p>\n            A Mac dashboard for site traffic, deploys, uptime, and SEO\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/father-web-monitoring?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1250659?app_id=339\">Link</a>\n          </p>",
-    "link": "https://www.producthunt.com/products/father-web-monitoring",
-    "published": "2026-09-14T13:10:06-07:00",
-    "highlight": "FATHER",
-    "fetched_at": "2026-09-15T18:38:12.110548+00:00"
   }
 ]
