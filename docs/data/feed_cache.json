@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://techcrunch.com/?p=3195443",
+    "source": "TechCrunch AI",
+    "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+    "highlight": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+    "fetched_at": "2026-12-05T05:28:54.008921+00:00"
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1304445",
+    "source": "Product Hunt",
+    "title": "Mikama for Stripe",
+    "summary": "<p>\n            Turn your Stripe Dashboard into a full set of books\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/mikama-for-stripe?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1304445?app_id=339\">Link</a>\n          </p>",
+    "link": "https://www.producthunt.com/products/mikama-for-stripe",
+    "published": "2026-11-04T08:09:56-08:00",
+    "highlight": "Mikama for Stripe",
+    "fetched_at": "2026-12-05T05:28:54.627972+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.06304v1",
     "source": "arXiv cs.AI",
     "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
@@ -978,25 +998,5 @@
     "published": "2026-09-15T17:30:02Z",
     "highlight": "LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence",
     "fetched_at": "2026-09-16T08:08:49.353478+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.17107v1",
-    "source": "arXiv cs.AI",
-    "title": "Symbolic Separation: Grounding Deep Agents in Knowledge Graphs for Trustworthy Operational Data Analytics",
-    "summary": "Generative AI promises natural language access to the massive numerical telemetry of data centers and Industry 4.0 installations, yet text-to-query and tool-using agents stay unreliable: even frontier models answer little more than half of real-world database questions, and far fewer of the multi-step, operational ones, because the LLM must compose how heterogeneous sources relate and hallucinates the relations, not just the fields. We propose symbolic separation: a deep agent reasons freely but may act on data only through an ontology-constrained Virtual Knowledge Graph with deterministic pre",
-    "link": "https://arxiv.org/abs/2609.17107v1",
-    "published": "2026-09-15T12:38:43Z",
-    "highlight": "Symbolic Separation: Grounding Deep Agents in Knowledge Graphs for Trustworthy Operational Data Analytics",
-    "fetched_at": "2026-09-16T02:39:39.122268+00:00"
-  },
-  {
-    "id": "https://techcrunch.com/?p=3163504",
-    "source": "TechCrunch AI",
-    "title": "Discover how to take your startup from prototype to production at TechCrunch Disrupt 2026",
-    "summary": "Learn how to scale your startup breakthrough from prototype to production at TechCrunch Disrupt 2026 with scaling leaders, Adrian Macneil (Foxglove), John Mackey (MBRYONICS), and Boris Sofman (Bedrock Robotics). Register before September 25 to save up to $200 on your pass.",
-    "link": "https://techcrunch.com/2026/09/15/discover-how-to-take-your-startup-from-prototype-to-production-at-techcrunch-disrupt-2026/",
-    "published": "Tue, 15 Sep 2026 14:30:00 +0000",
-    "highlight": "Discover how to take your startup from prototype to production at TechCrunch Disrupt 2026",
-    "fetched_at": "2026-09-15T18:38:11.424519+00:00"
   }
 ]
