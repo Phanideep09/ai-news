@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.07837v1",
+    "source": "arXiv cs.AI",
+    "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+    "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely",
+    "link": "https://arxiv.org/abs/2612.07837v1",
+    "published": "2026-12-04T17:17:02Z",
+    "highlight": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+    "fetched_at": "2026-12-07T18:02:24.806331+00:00"
+  },
+  {
     "id": "https://techcrunch.com/?p=3195443",
     "source": "TechCrunch AI",
     "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
@@ -988,15 +998,5 @@
     "published": "Wed, 16 Sep 2026 15:00:00 +0000",
     "highlight": "Robots are waiting for a ChatGPT moment: Nvidia\u2019s Les Karpas explains why at TechCrunch\u00a0Disrupt 2026",
     "fetched_at": "2026-09-16T18:35:12.504275+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.17488v1",
-    "source": "arXiv cs.AI",
-    "title": "LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence",
-    "summary": "We introduce LimiX-2, a new model in the LimiX family, developed through model and data scaling guided by our previously established scaling laws. LimiX-2 adopts the Contextual Mechanism Networks (CMNs) paradigm and is pretrained with Context-Conditional Masked Modeling (CCMM). CMNs shifts the organizing principle of in-context learning from target-centric prediction to mechanism-oriented joint modeling. Rather than centering the network on the $p(y \\mid x, D_{\\mathrm{context}})$ objective of conventional tabular PFNs, it is designed around learning $p(x, y \\mid D_{\\mathrm{context}})$, a conte",
-    "link": "https://arxiv.org/abs/2609.17488v1",
-    "published": "2026-09-15T17:30:02Z",
-    "highlight": "LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence",
-    "fetched_at": "2026-09-16T08:08:49.353478+00:00"
   }
 ]
