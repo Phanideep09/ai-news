@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.13675v1",
+    "source": "arXiv cs.AI",
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts col",
+    "link": "https://arxiv.org/abs/2612.13675v1",
+    "published": "2026-12-08T18:54:25Z",
+    "highlight": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "fetched_at": "2026-12-09T08:50:59.792954+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.11688v1",
     "source": "arXiv cs.AI",
     "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
@@ -988,15 +998,5 @@
     "published": "2026-09-17T12:47:17Z",
     "highlight": "QUALS: Corpus Equilibrium for Universal Forecasting via Pattern Quantization and Learnability Synchronization",
     "fetched_at": "2026-09-18T02:30:58.482766+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.18916v1",
-    "source": "arXiv cs.AI",
-    "title": "Higher-order pruning of experts in mixture-of-experts language models",
-    "summary": "Mixture-of-Experts (MoE) language models suffer from large parameter counts, which create a significant memory bottleneck. Expert pruning is the most direct approach for reducing this parameter count, yet existing methods make pruning decisions for each expert independently, and assume experts' contributions are purely additive. In reality, expert usage in MoEs is inherently cooperative. We derive HOPE (Higher-Order Pruning of Experts), a second-order pruning objective which provably minimizes an upper bound on the error resulting from pruning. We show that REAP (a state-of-the-art first-order",
-    "link": "https://arxiv.org/abs/2609.18916v1",
-    "published": "2026-09-16T16:55:46Z",
-    "highlight": "Higher-order pruning of experts in mixture-of-experts language models",
-    "fetched_at": "2026-09-17T08:15:34.733748+00:00"
   }
 ]
