@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.15466v1",
+    "source": "arXiv cs.AI",
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alp\u00f6ge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference? A highly intelligent system may discover ways of hijacking the verifier that we have never seen and may not anticipate.\n  We propose the $D^2$ Test (Demonstration and Diversification), which de",
+    "link": "https://arxiv.org/abs/2612.15466v1",
+    "published": "2026-12-09T18:50:10Z",
+    "highlight": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "fetched_at": "2026-12-10T12:20:27.240762+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.13675v1",
     "source": "arXiv cs.AI",
     "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
@@ -988,15 +998,5 @@
     "published": "2026-09-17T13:21:52Z",
     "highlight": "Accelerating Sharded Data Parallelism at Scale with Federated Learning",
     "fetched_at": "2026-09-18T02:30:57.844577+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.20156v1",
-    "source": "arXiv cs.AI",
-    "title": "QUALS: Corpus Equilibrium for Universal Forecasting via Pattern Quantization and Learnability Synchronization",
-    "summary": "Ubiquitous time series data across diverse domains enables critical applications in areas such as transportation systems and power grids. Recently, training foundation models on massive datasets to achieve accurate zero-shot forecasting has emerged as a major research focus. However, current studies predominantly prioritize architectural innovations while insufficiently addressing data diversity, often relying on simple data sampling strategies that fail to manage complex data distributions effectively, leading to inefficient use of training data and suboptimal performance. To address this, we",
-    "link": "https://arxiv.org/abs/2609.20156v1",
-    "published": "2026-09-17T12:47:17Z",
-    "highlight": "QUALS: Corpus Equilibrium for Universal Forecasting via Pattern Quantization and Learnability Synchronization",
-    "fetched_at": "2026-09-18T02:30:58.482766+00:00"
   }
 ]
