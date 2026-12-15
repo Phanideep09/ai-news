@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://news.ycombinator.com/item?id=50905712",
+    "source": "Hacker News (AI)",
+    "title": "7 Godlike AI Breakthroughs of 2026 (and Why 2027 Changes Everything) [video]",
+    "summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=cSunn5adu0w\">https://www.youtube.com/watch?v=cSunn5adu0w</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50905712\">https://news.ycombinator.com/item?id=50905712</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "link": "https://www.youtube.com/watch?v=cSunn5adu0w",
+    "published": "Tue, 15 Dec 2026 14:56:43 +0000",
+    "highlight": "7 Godlike AI Breakthroughs of 2026 (and Why 2027 Changes Everything) [video]",
+    "fetched_at": "2026-12-15T15:12:05.633381+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.15466v1",
     "source": "arXiv cs.AI",
     "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
@@ -988,15 +998,5 @@
     "published": "2026-09-17T17:22:43Z",
     "highlight": "Q&A on Any Spreadsheet Requires Interpreting Its Grid Structure",
     "fetched_at": "2026-09-18T13:17:16.537673+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.20359v1",
-    "source": "arXiv cs.AI",
-    "title": "Accelerating Sharded Data Parallelism at Scale with Federated Learning",
-    "summary": "The symbiotic scaling of artificial intelligence models and high-performance computing systems continually creates algorithmic challenges in their convergence. Foundation models (FMs) are a crucial example, requiring months-long training on thousands of cutting-edge GPUs. Sharded data parallelism (DP) is the dominant strategy to accelerate such computations by splitting data and models across multiple GPUs. However, it incurs prohibitive communication overhead when deployed at scale, particularly on multi-tier interconnects with heterogeneous performance. Inspired by the efficient communicatio",
-    "link": "https://arxiv.org/abs/2609.20359v1",
-    "published": "2026-09-17T13:21:52Z",
-    "highlight": "Accelerating Sharded Data Parallelism at Scale with Federated Learning",
-    "fetched_at": "2026-09-18T02:30:57.844577+00:00"
   }
 ]
