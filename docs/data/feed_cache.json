@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.25075v1",
+    "source": "arXiv cs.AI",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pr",
+    "link": "https://arxiv.org/abs/2612.25075v1",
+    "published": "2026-12-15T18:37:40Z",
+    "highlight": "Theta: A Foundation Model of Neural Networks",
+    "fetched_at": "2026-12-16T19:14:22.032090+00:00"
+  },
+  {
     "id": "https://news.ycombinator.com/item?id=50905712",
     "source": "Hacker News (AI)",
     "title": "7 Godlike AI Breakthroughs of 2026 (and Why 2027 Changes Everything) [video]",
@@ -988,15 +998,5 @@
     "published": "2026-09-16T16:59:56-07:00",
     "highlight": "Bolt Forge",
     "fetched_at": "2026-09-19T07:41:44.289557+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.20732v1",
-    "source": "arXiv cs.AI",
-    "title": "Q&A on Any Spreadsheet Requires Interpreting Its Grid Structure",
-    "summary": "Semantic cell annotation improves chunking interpretability for spreadsheets in LLM-driven RAG systems, aiding answer generation through enriched context rather than improved retrieval accuracy. We propose a novel framework of splitting any spreadsheet into interpretable chunks using cell role annotation. Our framework beats the state of the art, yet it faces a hard ceiling. Spreadsheets are fundamentally two-dimensional unstructured data with continuous relationships and infinite potential cell roles. Because classification models are restricted to finite, pre-defined classes, they cannot per",
-    "link": "https://arxiv.org/abs/2609.20732v1",
-    "published": "2026-09-17T17:22:43Z",
-    "highlight": "Q&A on Any Spreadsheet Requires Interpreting Its Grid Structure",
-    "fetched_at": "2026-09-18T13:17:16.537673+00:00"
   }
 ]
