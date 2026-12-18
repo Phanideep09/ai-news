@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.29375v1",
+    "source": "arXiv cs.AI",
+    "title": "WAMology: What Matters in World Action Modeling",
+    "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint v",
+    "link": "https://arxiv.org/abs/2612.29375v1",
+    "published": "2026-12-17T18:47:30Z",
+    "highlight": "WAMology: What Matters in World Action Modeling",
+    "fetched_at": "2026-12-18T21:28:17.706428+00:00"
+  },
+  {
     "id": "https://techcrunch.com/?p=3200622",
     "source": "TechCrunch AI",
     "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
@@ -988,15 +998,5 @@
     "published": "Mon, 21 Sep 2026 17:55:18 +0000",
     "highlight": "Meta\u2019s AI agent has been blocked from using Amazon.com",
     "fetched_at": "2026-09-21T21:30:08.106676+00:00"
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1242556",
-    "source": "Product Hunt",
-    "title": "Embedful",
-    "summary": "<p>\n             Launch customer dashboards in minutes\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/embedful?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1242556?app_id=339\">Link</a>\n          </p>",
-    "link": "https://www.producthunt.com/products/embedful",
-    "published": "2026-09-05T20:28:24-07:00",
-    "highlight": "Embedful",
-    "fetched_at": "2026-09-20T08:09:17.113470+00:00"
   }
 ]
