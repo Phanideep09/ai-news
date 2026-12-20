@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://news.ycombinator.com/item?id=50975384",
+    "source": "Hacker News (AI)",
+    "title": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+    "summary": "<p>Article URL: <a href=\"https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca\">https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975384\">https://news.ycombinator.com/item?id=50975384</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "link": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca",
+    "published": "Sun, 20 Dec 2026 10:34:49 +0000",
+    "highlight": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+    "fetched_at": "2026-12-20T11:27:11.278131+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.29375v1",
     "source": "arXiv cs.AI",
     "title": "WAMology: What Matters in World Action Modeling",
@@ -988,15 +998,5 @@
     "published": "2026-09-22T12:53:35Z",
     "highlight": "TransBERT: A Framework for Synthetic Translation in Domain-Specific Language Modeling",
     "fetched_at": "2026-09-23T02:40:25.301486+00:00"
-  },
-  {
-    "id": "https://techcrunch.com/?p=3167633",
-    "source": "TechCrunch AI",
-    "title": "OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes",
-    "summary": "OpenAI is launching two new models, which it says are cut from the same cloth as Astra.",
-    "link": "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/",
-    "published": "Tue, 22 Sep 2026 18:00:00 +0000",
-    "highlight": "OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes",
-    "fetched_at": "2026-09-22T18:26:22.943883+00:00"
   }
 ]
