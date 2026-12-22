@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.31123v1",
+    "source": "arXiv cs.AI",
+    "title": "A scalable architecture for learning economic world models",
+    "summary": "The economy is an evolving self-organized complex adaptive system for which improvements in prediction and control would enable better public policy, business, and financial decisions. Despite this, the accuracy of macroeconomic forecasts has hardly improved in the last fifty years. While the AI revolution has led to breakthroughs in many other domains, this has not yet happened in economics. This paper discusses the challenges in applying machine learning and inference to economic phenomena and then proposes a methodology for constructing economic world models that can potentially make learni",
+    "link": "https://arxiv.org/abs/2612.31123v1",
+    "published": "2026-12-18T16:42:17Z",
+    "highlight": "A scalable architecture for learning economic world models",
+    "fetched_at": "2026-12-22T02:29:54.034639+00:00"
+  },
+  {
     "id": "https://news.ycombinator.com/item?id=50975384",
     "source": "Hacker News (AI)",
     "title": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
@@ -988,15 +998,5 @@
     "published": "2026-09-22T17:55:59Z",
     "highlight": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
     "fetched_at": "2026-09-23T08:09:05.293257+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.26347v1",
-    "source": "arXiv cs.AI",
-    "title": "TransBERT: A Framework for Synthetic Translation in Domain-Specific Language Modeling",
-    "summary": "The scarcity of non-English language data in specialized domains significantly limits the development of effective Natural Language Processing (NLP) tools. We present TransBERT, a novel framework for pre-training language models using exclusively synthetically translated text, and introduce TransCorpus, a scalable translation toolkit. Focusing on the life sciences domain in French, our approach demonstrates that state-of-the-art performance on various downstream tasks can be achieved solely by leveraging synthetically translated data. We release the TransCorpus toolkit, the TransCorpus-bio-fr ",
-    "link": "https://arxiv.org/abs/2609.26347v1",
-    "published": "2026-09-22T12:53:35Z",
-    "highlight": "TransBERT: A Framework for Synthetic Translation in Domain-Specific Language Modeling",
-    "fetched_at": "2026-09-23T02:40:25.301486+00:00"
   }
 ]
