@@ -1,5 +1,25 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.35449v1",
+    "source": "arXiv cs.AI",
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA ",
+    "link": "https://arxiv.org/abs/2612.35449v1",
+    "published": "2026-12-21T18:44:21Z",
+    "highlight": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "fetched_at": "2026-12-23T00:55:25.264312+00:00"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.35423v1",
+    "source": "arXiv cs.AI",
+    "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
+    "summary": "Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achieved by clairvoyant schedulers, which are schedulers that know the output lengths of requests ahead of time. However, even the Smallest Volume First (SVF) scheduling algorithm, a state-of-the-art clairvoyant scheduler, only guarantees that its latency is no more than approximately $3\\times$ that of the optimal scheduler -- a relatively loose bound. In this paper, we investigate",
+    "link": "https://arxiv.org/abs/2612.35423v1",
+    "published": "2026-12-21T18:30:35Z",
+    "highlight": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
+    "fetched_at": "2026-12-23T00:55:25.821834+00:00"
+  },
+  {
     "id": "tag:www.producthunt.com,2005:Post/1374917",
     "source": "Product Hunt",
     "title": "GPT-Ada",
@@ -978,25 +998,5 @@
     "published": "2026-09-24T17:50:25Z",
     "highlight": "PoEM: Predicting RL Outcomes from Existing Policies",
     "fetched_at": "2026-09-25T02:47:00.558800+00:00"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=49837913",
-    "source": "Hacker News (AI)",
-    "title": "Building an Ultra-High Throughput AI-SQL Engine",
-    "summary": "<p>Article URL: <a href=\"https://fsdatalab.github.io/blog/introducing-quail/\">https://fsdatalab.github.io/blog/introducing-quail/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=49837913\">https://news.ycombinator.com/item?id=49837913</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "link": "https://fsdatalab.github.io/blog/introducing-quail/",
-    "published": "Thu, 24 Sep 2026 22:56:37 +0000",
-    "highlight": "Building an Ultra-High Throughput AI-SQL Engine",
-    "fetched_at": "2026-09-24T23:42:24.723675+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.26637v1",
-    "source": "arXiv cs.AI",
-    "title": "Capable yet Parsimonious: Extracting and Characterizing Hidden Chain-of-Thought in Frontier Models",
-    "summary": "The rapid capability gains of frontier language models are widely attributed to improved reasoning abilities, yet this cannot be verified as raw CoT traces in closed-source systems are hidden. By registering a simple custom tool through a standard API feature, we induce frontier models to externalize intermediate reasoning. Because these traces may reflect post-hoc rationalization rather than genuine reasoning, we first evaluate against native CoT on open-source models and extend to closed-source frontier models including GPT-6 Astra. We find that the extracted reasoning matches native reasoni",
-    "link": "https://arxiv.org/abs/2609.26637v1",
-    "published": "2026-09-22T16:10:18Z",
-    "highlight": "Capable yet Parsimonious: Extracting and Characterizing Hidden Chain-of-Thought in Frontier Models",
-    "fetched_at": "2026-09-23T18:45:18.308553+00:00"
   }
 ]
