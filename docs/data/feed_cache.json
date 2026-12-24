@@ -1,5 +1,25 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.39699v1",
+    "source": "arXiv cs.AI",
+    "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+    "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation models typically preserve channel-level structure during pretraining while leaving cross-channel aggregation to downstream adaptation, where labeled data are limited. We introduce a factorized spatiotemporal masked autoencoder for iEEG foundation mod",
+    "link": "https://arxiv.org/abs/2612.39699v1",
+    "published": "2026-12-23T18:34:36Z",
+    "highlight": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+    "fetched_at": "2026-12-24T18:08:00.659232+00:00"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.39658v1",
+    "source": "arXiv cs.AI",
+    "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+    "summary": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We study amortized completion: from k posed RGB frames, answer whether any 3D point is surface, including points no frame saw. We start with a small encoder that combines views using only their camera poses. Trained to predict unseen views, it locates objects better than raw features with poses when views are few, but its errors stay large, because a pose does not say how far away thi",
+    "link": "https://arxiv.org/abs/2612.39658v1",
+    "published": "2026-12-23T18:15:34Z",
+    "highlight": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+    "fetched_at": "2026-12-24T18:08:01.419708+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.39739v1",
     "source": "arXiv cs.AI",
     "title": "The Harness: One Agent Harness for Anything that Acts",
@@ -978,25 +998,5 @@
     "published": "2026-09-25T16:11:42Z",
     "highlight": "Segment-Level Agentic Topic Modeling for Improved Data Exploration and Resource Efficiency",
     "fetched_at": "2026-09-29T00:45:32.711688+00:00"
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1258050",
-    "source": "Product Hunt",
-    "title": "TourKit",
-    "summary": "<p>\n            Lightweight product tours with a hosted dashboard\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/tourkit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1258050?app_id=339\">Link</a>\n          </p>",
-    "link": "https://www.producthunt.com/products/tourkit",
-    "published": "2026-09-22T03:04:14-07:00",
-    "highlight": "TourKit",
-    "fetched_at": "2026-09-26T13:31:53.239559+00:00"
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1260549",
-    "source": "Product Hunt",
-    "title": "Basedash MCP write",
-    "summary": "<p>\n            Build charts and dashboards from Cursor and Claude\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/basedash?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1260549?app_id=339\">Link</a>\n          </p>",
-    "link": "https://www.producthunt.com/products/basedash",
-    "published": "2026-09-24T15:20:29-07:00",
-    "highlight": "Basedash MCP write",
-    "fetched_at": "2026-09-25T08:24:21.219047+00:00"
   }
 ]
