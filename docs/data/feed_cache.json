@@ -1,5 +1,15 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.39739v1",
+    "source": "arXiv cs.AI",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes progra",
+    "link": "https://arxiv.org/abs/2612.39739v1",
+    "published": "2026-12-23T18:52:51Z",
+    "highlight": "The Harness: One Agent Harness for Anything that Acts",
+    "fetched_at": "2026-12-24T09:41:49.852073+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.35449v1",
     "source": "arXiv cs.AI",
     "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
@@ -988,15 +998,5 @@
     "published": "2026-09-24T15:20:29-07:00",
     "highlight": "Basedash MCP write",
     "fetched_at": "2026-09-25T08:24:21.219047+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.30226v1",
-    "source": "arXiv cs.AI",
-    "title": "PoEM: Predicting RL Outcomes from Existing Policies",
-    "summary": "Foundation models are post-trained with reinforcement learning (RL) to maximize specific rewards, such as human alignment, correctness, or instruction following. This post-training process is computationally intensive, sometimes unstable, and has to be run from scratch every time the reward model changes or when we want to combine multiple rewards. We hence ask: given a new reward function, is it possible to predict the RL outcomes without actually running RL on it? We answer this in the affirmative by introducing PoEM, a framework to predict the outputs of RL on a new reward function using a ",
-    "link": "https://arxiv.org/abs/2609.30226v1",
-    "published": "2026-09-24T17:50:25Z",
-    "highlight": "PoEM: Predicting RL Outcomes from Existing Policies",
-    "fetched_at": "2026-09-25T02:47:00.558800+00:00"
   }
 ]
