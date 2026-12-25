@@ -1,5 +1,15 @@
 [
   {
+    "id": "tag:www.producthunt.com,2005:Post/1363400",
+    "source": "Product Hunt",
+    "title": "Hunted Space 3",
+    "summary": "<p>\n            Your Product Hunt HQ: early stats, insights and dashboards\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/hunted-space?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1363400?app_id=339\">Link</a>\n          </p>",
+    "link": "https://www.producthunt.com/products/hunted-space",
+    "published": "2026-12-15T07:10:23-08:00",
+    "highlight": "Hunted Space 3",
+    "fetched_at": "2026-12-25T09:43:50.952781+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.39699v1",
     "source": "arXiv cs.AI",
     "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
@@ -988,15 +998,5 @@
     "published": "2026-09-28T17:40:32Z",
     "highlight": "Distillation Defenses Easily Break After Reinforcement Learning",
     "fetched_at": "2026-09-29T17:23:11.555876+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.31460v1",
-    "source": "arXiv cs.AI",
-    "title": "Segment-Level Agentic Topic Modeling for Improved Data Exploration and Resource Efficiency",
-    "summary": "Topic modeling is an effective technique for discovering hidden themes within documents and is widely used in text mining and data analysis across a variety of industry sectors. Recently, large language model (LLM)-based topic models have been emerged that prompt LLMs to generate topics then assign the topics to documents, producing more natural and human-readable topics than conventional topic modeling algorithms. However, the nature of topic assignment process causes certain drawbacks, such as the incapability to produce topic distributions over a document, too broad or narrow topics, and hi",
-    "link": "https://arxiv.org/abs/2609.31460v1",
-    "published": "2026-09-25T16:11:42Z",
-    "highlight": "Segment-Level Agentic Topic Modeling for Improved Data Exploration and Resource Efficiency",
-    "fetched_at": "2026-09-29T00:45:32.711688+00:00"
   }
 ]
