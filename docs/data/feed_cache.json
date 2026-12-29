@@ -1,5 +1,25 @@
 [
   {
+    "id": "http://arxiv.org/abs/2612.45247v1",
+    "source": "arXiv cs.AI",
+    "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
+    "summary": "We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-performance Rust engine that routes each question to vector retrieval, to SQL analytics behind a pluggable backend, or to both, followed by a cross-check of the document's claim against the data. On a geoscience corpus, retrieval takes 7.33 ms on average and a complete answer 880 to 1,076 ms. Under 1% of latency is retrieval, and the rest is sequential language-model round trips, each adding 403 ms (95% int",
+    "link": "https://arxiv.org/abs/2612.45247v1",
+    "published": "2026-12-28T17:49:44Z",
+    "highlight": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
+    "fetched_at": "2026-12-29T21:40:26.229069+00:00"
+  },
+  {
+    "id": "http://arxiv.org/abs/2612.45239v1",
+    "source": "arXiv cs.AI",
+    "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+    "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow and grows key-value (KV) caches linearly. Unifying continuous monitoring, native speech interruption, and bounded memory inside one model causes three failures: unstable speech training from mismatched modality scales, incomplete KV caches when early exit skips upper layers, and falsely claiming unsp",
+    "link": "https://arxiv.org/abs/2612.45239v1",
+    "published": "2026-12-28T17:47:35Z",
+    "highlight": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+    "fetched_at": "2026-12-29T21:40:26.939638+00:00"
+  },
+  {
     "id": "http://arxiv.org/abs/2612.45391v1",
     "source": "arXiv cs.AI",
     "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
@@ -978,25 +998,5 @@
     "published": "2026-09-29T12:14:03-07:00",
     "highlight": "Basedash chat dashboard preview",
     "fetched_at": "2026-10-01T20:01:07.898412+00:00"
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1257243",
-    "source": "Product Hunt",
-    "title": "NotchDodo",
-    "summary": "<p>\n            NotchDodo turns your notch into a full-blown dashboard.\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/notchdodo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1257243?app_id=339\">Link</a>\n          </p>",
-    "link": "https://www.producthunt.com/products/notchdodo",
-    "published": "2026-09-21T07:21:55-07:00",
-    "highlight": "NotchDodo",
-    "fetched_at": "2026-09-30T21:43:28.506410+00:00"
-  },
-  {
-    "id": "http://arxiv.org/abs/2609.38178v1",
-    "source": "arXiv cs.AI",
-    "title": "Skill-Space Shooting for Autonomous Robot Policy Improvement",
-    "summary": "Robots deployed in the physical world must be able to improve beyond their initial training as they encounter new situations and failures. For this improvement to scale across tasks, it must make effective use of experience without requiring human demonstration of each correction. Recent agentic systems offer a way to reduce this reliance on human effort by using foundation models to autonomously compose learned behaviors to complete tasks. Yet completing tasks this way does not itself teach a task policy to overcome its own failures; that requires turning these behaviors into learnable correc",
-    "link": "https://arxiv.org/abs/2609.38178v1",
-    "published": "2026-09-29T17:59:55Z",
-    "highlight": "Skill-Space Shooting for Autonomous Robot Policy Improvement",
-    "fetched_at": "2026-09-30T11:40:52.845983+00:00"
   }
 ]
